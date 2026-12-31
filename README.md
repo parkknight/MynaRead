@@ -6,7 +6,7 @@
 
 ## TL;DR
 Traditional live captioning always lags behind audio, so MynaRead delays the audio stream itself to sync with the caption.<bR>
- - Great for audio-only content like audiobooks, podcasts, and lectures (zero-lag caption!) <bR>
+ - Great for audio-only content like **audiobooks, podcasts, and lectures** (zero-lag caption!) <bR>
  - So-so for music (word error rate for lyrics is somewhat high). <bR>
  - Not so good for audio-visual content like Youtube (the video will not sync with the audio). <bR>
   <bR>
