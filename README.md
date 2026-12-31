@@ -1,9 +1,7 @@
 # MynaRead
 
 <p align="center">
-  <img src="images/Screenshot_2.png" alt="Image 1" width="250" />
-  <img src="images/Screenshot_3.png" alt="Image 1" width="250" />
-  <img src="images/Screenshot_4.png" alt="Image 1" width="250" />
+  <img src="images/Screenshot_1.png" alt="Image 1"/>
 </p>
 
 ## TL;DR
@@ -48,6 +46,12 @@ This program requires installing the `MynaRead Bridge` companion app from Chrome
 ---
   
 ## What MynaRead Does
+
+<p align="center">
+  <img src="images/Screenshot_2.png" alt="Image 1" width="250" />
+  <img src="images/Screenshot_3.png" alt="Image 1" width="250" />
+  <img src="images/Screenshot_4.png" alt="Image 1" width="250" />
+</p>
   
 - **Zero-Lag Synchronized Captions:** Instead of captions appearing seconds *after* someone speaks, MynaRead transcribes audio immediately while delaying audio playback by a small configurable buffer (default **2.5 s**, adjustable **0.5–12.0 s**). When you hear a sentence, its caption is already on screen.
 - **One-Click Browser Tab Capture:** Capture audio from any Chrome/Chromium tab via the **MynaRead Bridge** extension (toolbar popup or right-click menu) without configuring virtual audio cables.
