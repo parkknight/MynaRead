@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <title>MynaRead</title>
+    <link rel="icon" href="iconfull.png" type="image/png" />
+    <style>
+        :root {
+            color-scheme: dark;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html,
+        body {
+            margin: 0;
+            height: 100%;
+            background: #0e1015;
+            color: #f3f4f6;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            overflow: hidden;
+        }
+
+        .landing {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+            width: 100%;
+            height: 100dvh;
+            padding: 24px;
+            text-decoration: none;
+            color: inherit;
+            user-select: none;
+            touch-action: manipulation;
+            transition: background-color 0.15s ease;
+        }
+
+        .icon {
+            width: 88px;
+            height: 88px;
+            object-fit: contain;
+            border-radius: 20px;
+            filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.55));
+        }
+
+        .title {
+            margin: 0;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: #ffffff;
+        }
+
+        .hint {
+            margin-top: 6px;
+            padding: 10px 20px;
+            border-radius: 999px;
+            background: #191d28;
+            border: 1px solid #30374a;
+            color: #cbd5e1;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .hint:hover {
+            background: #23293a;
+            border-color: #3f4a63;
+            color: #ffffff;
+        }
+
+        .hint:active {
+            background: #2563eb;
+            border-color: #3b82f6;
+            color: #ffffff;
+        }
+
+        .portBox {
+            margin-top: 8px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            background: #141822;
+            border: 1px solid #262c3d;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .portRow {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+
+        .portRow input {
+            width: 74px;
+            background: #0e1015;
+            color: #f3f4f6;
+            border: 1px solid #31384a;
+            border-radius: 6px;
+            padding: 5px 6px;
+            font-size: 12.5px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            text-align: center;
+        }
+
+        .portRow button {
+            padding: 5px 10px;
+            border-radius: 6px;
+            border: 1px solid #30374a;
+            background: #222634;
+            color: #f3f4f6;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        .portRow button:hover {
+            background: #2c3244;
+        }
+
+        .portErr {
+            font-size: 11px;
+            color: #f87171;
+            min-height: 13px;
+        }
+    </style>
+</head>
+<body>
+  <div class="landing">
+    <img class="icon" src="iconfull.png" alt="MynaRead" width="88" height="88" />
+    <h1 class="title">MynaRead</h1>
+    <p style="margin:0;color:#9ca3af;font-size:14px;text-align:center;max-width:320px;line-height:1.45;">
+        This extension requires the MynaRead desktop companion app running on your PC.
+    </p>
+    <a class="hint" href="https://github.com/parkknight/MynaRead" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+        Download from GitHub ↗
+    </a>
+    <button id="startServerBtn" type="button" class="hint" style="cursor:pointer;">
+        Start MynaRead Server
+    </button>
+    <span id="statusHint" style="font-size:12px;color:#6b7280;">Waiting for MynaRead server...</span>
+    <div class="portBox">
+        <div class="portRow">
+            <label for="portInput">Port</label>
+            <input id="portInput" type="number" min="1024" max="65535" value="8765" />
+            <button id="savePortBtn" type="button">Save</button>
+            <button id="resetPortBtn" type="button" title="Reset to default port 8765">Reset</button>
+        </div>
+        <div class="portErr" id="portErr"></div>
+    </div>
+</div>
+
+ <script src="waiting.js"></script>
+</body>
+</html>

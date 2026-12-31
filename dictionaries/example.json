@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "publication_year": "1851",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ahab": 2.5,
+    "Bildad": 2.5,
+    "Bulkington": 2.5,
+    "Cetology": 2.5,
+    "Daggoo": 2.5,
+    "Fedallah": 2.5,
+    "harpooneer": 2.5,
+    "Ishmael": 2.5,
+    "Jeroboam": 2.5,
+    "Mapple": 2.5,
+    "Nantucket": 2.5,
+    "Peleg": 2.5,
+    "Pequod": 2.5,
+    "Queequeg": 2.5,
+    "Starbuck": 2.5,
+    "Tashtego": 2.5
+  },
+  "replacements": {
+    "Queequeg": [
+      "quick wig",
+      "queek weg",
+      "kwee kweg",
+      "quig weg"
+    ],
+    "Pequod": [
+      "peapod",
+      "pee quad",
+      "p quad"
+    ],
+    "Tashtego": [
+      "tash tego",
+      "tosh tego",
+      "tash to go"
+    ],
+    "Daggoo": [
+      "da goo",
+      "dagoo"
+    ],
+    "Fedallah": [
+      "fed alla",
+      "fay dalla",
+      "fed ala"
+    ],
+    "Bildad": [
+      "bill dad",
+      "build dad"
+    ],
+    "Peleg": [
+      "pee leg",
+      "pay leg"
+    ],
+    "Ishmael": [
+      "ish mail",
+      "ish male"
+    ],
+    "Father Mapple": [
+      "father maple",
+      "father mapel"
+    ],
+    "Jeroboam": [
+      "jero boam",
+      "jerry boam"
+    ],
+    "harpooneer": [
+      "harpoon ear",
+      "harpooner"
+    ]
+  }
+}

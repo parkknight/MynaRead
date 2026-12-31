@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <title>MynaRead</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <style>
+        :root {
+            color-scheme: dark;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html,
+        body {
+            margin: 0;
+            height: 100%;
+            background: #0e1015;
+            color: #f3f4f6;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            overflow: hidden;
+        }
+
+        .landing {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+            width: 100%;
+            height: 100dvh;
+            padding: 24px;
+            overflow: hidden;
+            text-decoration: none;
+            color: inherit;
+            user-select: none;
+            touch-action: manipulation;
+            transition: background-color 0.15s ease;
+        }
+
+        .landing:active {
+            background: #141822;
+        }
+
+        .ripples {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0;
+            animation: fade-in 2s ease-out 0.15s forwards;
+        }
+
+        .ripple {
+            position: absolute;
+            width: clamp(140px, 38vmin, 220px);
+            height: clamp(140px, 38vmin, 220px);
+            border-radius: 50%;
+            border: 1px solid rgba(147, 197, 253, 0.35);
+            animation: ripple-expand 6s cubic-bezier(0.22, 0.61, 0.36, 1) infinite;
+        }
+
+        .ripple:nth-child(2) {
+            animation-delay: -2s;
+        }
+
+        .ripple:nth-child(3) {
+            animation-delay: -4s;
+        }
+
+        .icon,
+        .title,
+        .hint {
+            position: relative;
+            z-index: 1;
+            opacity: 0;
+            animation: fade-in 0.8s ease-out forwards;
+        }
+
+        .icon {
+            width: 88px;
+            height: 88px;
+            object-fit: contain;
+            border-radius: 20px;
+            filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.55));
+        }
+
+        .title {
+            margin: 0;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: #ffffff;
+            animation-delay: 0.08s;
+        }
+
+        .hint {
+            margin-top: 6px;
+            padding: 10px 20px;
+            border-radius: 999px;
+            background: #191d28;
+            border: 1px solid #30374a;
+            color: #cbd5e1;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+            animation-delay: 0.16s;
+        }
+
+        .landing:active .hint {
+            background: #2563eb;
+            border-color: #3b82f6;
+            color: #ffffff;
+        }
+
+        @keyframes fade-in {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes ripple-expand {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: scale(2.6);
+                opacity: 0;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .ripples,
+            .icon,
+            .title,
+            .hint {
+                animation: none;
+                opacity: 1;
+            }
+
+            .ripple {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="landing" href="/" aria-label="Open MynaRead" data-i18n-aria="landing.open_aria">
+        <div class="ripples" aria-hidden="true">
+            <span class="ripple"></span>
+            <span class="ripple"></span>
+            <span class="ripple"></span>
+        </div>
+        <img class="icon" src="iconfull.png" alt="MynaRead" width="88" height="88" />
+        <h1 class="title">MynaRead</h1>
+        <span class="hint" data-i18n="landing.tap_hint">Tap anywhere to open</span>
+    </a>
+
+    <script src="/static/i18n.js"></script>
+    <script>
+        if (location.search) {
+            try {
+                history.replaceState(null, '', location.pathname);
+            } catch (_) { }
+        }
+    </script>
+</body>
+
+</html>

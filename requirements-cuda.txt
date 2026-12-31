@@ -1,0 +1,11 @@
+# Optional NVIDIA CUDA 12 / cuDNN 9 add-on for Windows & Linux (NVIDIA GPUs only)
+# Installed automatically when running setup.bat --cuda or ./setup.sh --cuda
+# Not needed for CPU models or CPU Music Mode; not supported on macOS or AMD/Intel GPUs.
+faster-whisper>=1.1
+nvidia-cublas-cu12
+nvidia-cuda-nvrtc-cu12
+nvidia-cuda-runtime-cu12
+nvidia-cudnn-cu12
+nvidia-cufft-cu12
+nvidia-curand-cu12
+nvidia-nvjitlink-cu12

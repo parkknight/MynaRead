@@ -1,0 +1,293 @@
+.hubRoot {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 0;
+    flex: 1;
+    color: #f3f4f6;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.hubToolbar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.hubSearchInput {
+    flex: 1;
+    min-width: 0;
+    background: #101218;
+    color: #f3f4f6;
+    border: 1px solid #31384a;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 13px;
+}
+
+.hubSearchInput:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.hubBtn {
+    background: #222634;
+    color: #f3f4f6;
+    border: 1px solid #303647;
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hubBtn:hover {
+    background: #2c3244;
+    border-color: #3b445b;
+}
+
+.hubBtn:disabled {
+    opacity: 0.55;
+    cursor: wait;
+}
+
+.hubBtn.primary {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #fff;
+    font-weight: 600;
+}
+
+.hubBtn.primary:hover {
+    background: #1d4ed8;
+}
+
+.hubBtn.active {
+    background: #14532d;
+    border-color: #22c55e;
+    color: #dcfce7;
+}
+
+.hubBreadcrumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    font-size: 12px;
+    color: #9ca3af;
+    padding: 2px 2px;
+}
+
+.hubCrumb {
+    background: transparent;
+    border: none;
+    color: #93c5fd;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+
+.hubCrumb:hover {
+    background: #232836;
+}
+
+.hubCrumb.current {
+    color: #f3f4f6;
+    font-weight: 600;
+    cursor: default;
+}
+
+.hubCrumb.current:hover {
+    background: transparent;
+}
+
+.hubCrumbSep {
+    color: #4b5563;
+    user-select: none;
+}
+
+.hubStatus {
+    font-size: 11.5px;
+    color: #9ca3af;
+    min-height: 16px;
+    padding: 0 2px;
+}
+
+.hubStatus.err {
+    color: #fca5a5;
+}
+
+.hubStatus.ok {
+    color: #86efac;
+}
+
+.hubWarn {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    background: #2b2110;
+    border: 1px solid #92400e;
+    color: #fde68a;
+    border-radius: 8px;
+    padding: 6px 8px 6px 9px;
+    font-size: 11.5px;
+    line-height: 1.35;
+}
+
+.hubWarnText {
+    flex: 1;
+    min-width: 0;
+}
+
+.hubWarnClose {
+    flex: 0 0 auto;
+    background: transparent;
+    border: none;
+    color: #fcd34d;
+    font-size: 15px;
+    line-height: 1;
+    padding: 0 3px;
+    margin: -1px -2px 0 0;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.hubWarnClose:hover {
+    opacity: 1;
+    background: rgba(253, 230, 138, 0.14);
+}
+
+.hubList {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-right: 2px;
+}
+
+.hubSectionLabel {
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6b7280;
+    padding: 4px 2px 0;
+}
+
+.hubFolderRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    text-align: left;
+    background: #151924;
+    border: 1px solid #282f40;
+    border-radius: 9px;
+    padding: 9px 11px;
+    color: #f3f4f6;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.hubFolderRow:hover {
+    background: #1e2433;
+    border-color: #3b445b;
+}
+
+.hubFolderLeft {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.hubFolderName {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+.hubFolderMeta {
+    flex: 0 0 auto;
+    font-size: 11px;
+    color: #6b7280;
+}
+
+.hubDictRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: #12151e;
+    border: 1px solid #262c3d;
+    border-radius: 9px;
+    padding: 9px 11px;
+}
+
+.hubDictInfo {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.hubDictTitle {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #f3f4f6;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.hubDictMeta {
+    font-size: 11px;
+    color: #9ca3af;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.hubEmpty {
+    background: #12151e;
+    border: 1px dashed #2e3547;
+    border-radius: 9px;
+    padding: 18px 14px;
+    text-align: center;
+    font-size: 12.5px;
+    color: #9ca3af;
+    line-height: 1.5;
+}
+
+.hubFooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11px;
+    color: #6b7280;
+    padding-top: 2px;
+}
+
+.hubRepoLink {
+    color: #93c5fd;
+    text-decoration: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.hubRepoLink:hover {
+    text-decoration: underline;
+}

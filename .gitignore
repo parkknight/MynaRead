@@ -1,0 +1,37 @@
+# Environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Runtime data and local state
+models/
+transcripts/
+dictionaries/*
+!dictionaries/example.json
+logs/
+chrome_profile/
+settings.json
+native_host/com.mynaread.launcher.json
+*.log
+*.tmp
+
+# Extension packaging / keys
+*.pem
+*.crx
+*.zip
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
