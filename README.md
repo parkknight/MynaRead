@@ -1,10 +1,10 @@
 # MynaRead
 
 <p align="center">
-  <img src="images/Screenshot_1.png" alt="Image 1"/>
-  <img src="images/Screenshot_2.png" alt="Image 2"/>
-  <img src="images/Screenshot_3.png" alt="Image 3"/>
-  <img src="images/Screenshot_4.png" alt="Image 4"/>
+  <img src="images/Screenshot_1.png" alt="Image 1" width="250" />
+  <img src="images/Screenshot_2.png" alt="Image 1" width="250" />
+  <img src="images/Screenshot_3.png" alt="Image 1" width="250" />
+  <img src="images/Screenshot_4.png" alt="Image 1" width="250" />
 </p>
 
 ## TL;DR
