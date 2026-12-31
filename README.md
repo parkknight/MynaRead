@@ -15,7 +15,7 @@ MynaRead captures audio from any Chrome browser tab or local audio file, transcr
 <br>
 (Note: This program runs locally, so even if you want only want to read the caption on your phone, you need to keep the program running on your computer.)<bR>
 <br>
-This program requires installing the `MynaRead Bridge` companion app. Either download from Chrome Web Store (recommended) or install manually from `chrome://extensions/`.<bR>
+This program requires installing the `MynaRead Bridge` companion app. Either download from the [Chrome Web Store](https://chromewebstore.google.com/detail/mynaread-bridge/bpokcgkfgidpcabgifnlhkcjimeimloj) (recommended) or install manually from `chrome://extensions/`.<bR>
 
   
 ---
