@@ -1,7 +1,7 @@
 # MynaRead
 
 <p align="center">
-  <img src="images/Screenshot_1.png" alt="Image 1" width="250" />
+  <img src="images/Screenshot_1.png" alt="Image 1" width="500" />
 </p>
 
 ## TL;DR
