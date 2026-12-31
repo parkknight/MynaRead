@@ -28,16 +28,16 @@ This program requires installing the `MynaRead Bridge` companion app. Either dow
   
 - [What MynaRead Does](#what-mynaread-does)
 - [How It Works](#how-it-works)
-- [Installation](#installation)
+- [Installation](#installation) <br>
   - [1. Install the Chrome Extension](#1-install-the-chrome-extension) <br>
   - [2. Download MynaRead](#2-download-mynaread) <br>
   - [3. Run the One-Time Setup Script](#3-run-the-one-time-setup-script) <br>
   - [OS-Specific Dependencies](#os-specific-dependencies) <br>
   - [Setup Script Options](#setup-script-options)
-- [Quick Start](#quick-start)
+- [Quick Start](#quick-start) <br>
   - [Phone / Companion Device Access](#phone--companion-device-access) <br>
   - [Manual CLI Launch](#manual-cli-launch) <br>
-- [Chrome Extension Permissions Explained](#chrome-extension-permissions-explained)
+- [Chrome Extension Permissions Explained](#chrome-extension-permissions-explained) <br>
   - [API Permissions](#api-permissions) <br>
   - [Host Permissions](#host-permissions) <br>
   - [Security Summary](#privacy--security-summary)
