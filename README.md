@@ -117,7 +117,7 @@ MynaRead supports **Windows**, **macOS**, and **Linux** (64-bit).
   
 ### 1. Install the Chrome Extension
   
-Install **MynaRead Bridge** from the Chrome Web Store *[Link: TBD]*.
+Install **MynaRead Bridge** from the [Chrome Web Store](https://chromewebstore.google.com/detail/mynaread-bridge/bpokcgkfgidpcabgifnlhkcjimeimloj). 
   
 > **Developers / unpacked installs:** If you are testing from source rather than the Chrome Web Store, open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, select the `mynaread-extension/` subfolder, copy its 32-letter Extension ID, and pass `--ext-id <your-id>` to the setup script below.
   
