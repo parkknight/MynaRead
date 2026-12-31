@@ -1,7 +1,6 @@
 # MynaRead
 
 <p align="center">
-  <img src="images/Screenshot_1.png" alt="Image 1" width="250" />
   <img src="images/Screenshot_2.png" alt="Image 1" width="250" />
   <img src="images/Screenshot_3.png" alt="Image 1" width="250" />
   <img src="images/Screenshot_4.png" alt="Image 1" width="250" />
