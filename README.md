@@ -6,14 +6,14 @@
 
 ## TL;DR
 Traditional live captioning always lags behind audio, so MynaRead delays the audio stream itself to sync with the caption.<bR>
- - Great for audio-only content like **audiobooks, podcasts, and lectures** (zero-lag caption!) <bR>
- - So-so for music (word error rate for lyrics is somewhat high). <bR>
- - Not so good for audio-visual content like Youtube (the video will not sync with the audio). <bR>
-  <bR>
-MynaRead captures audio from any Chrome browser tab or local audio file, transcribes it on your computer, and streams the captions in sync with delayed audio to your desktop or phone.<bR>
-<bR>
+- Great for audio-only content like **audiobooks, podcasts, and lectures** (zero-lag caption!) <br>
+- So-so for music (word error rate for lyrics is somewhat high). <br>
+- Not so good for audio-visual content like Youtube (the video will not sync with the audio). <br>
+  <br>
+MynaRead captures audio from any Chrome browser tab or local audio file, transcribes it on your computer, and streams the captions in sync with delayed audio to your desktop or phone.<br>
+<br>
 (Note: This program runs locally, so even if you want only want to read the caption on your phone, you need to keep the program running on your computer.)<bR>
-<bR>
+<br>
 This program requires installing the `MynaRead Bridge` companion app. Either download from Chrome Web Store (recommended) or install manually from `chrome://extensions/`.<bR>
 
   
@@ -28,17 +28,17 @@ This program requires installing the `MynaRead Bridge` companion app. Either dow
 - [What MynaRead Does](#what-mynaread-does)
 - [How It Works](#how-it-works)
 - [Installation](#installation)
-  - [1. Install the Chrome Extension](#1-install-the-chrome-extension)
-  - [2. Download MynaRead](#2-download-mynaread)
-  - [3. Run the One-Time Setup Script](#3-run-the-one-time-setup-script)
-  - [OS-Specific Dependencies](#os-specific-dependencies)
+  - [1. Install the Chrome Extension](#1-install-the-chrome-extension) <br>
+  - [2. Download MynaRead](#2-download-mynaread) <br>
+  - [3. Run the One-Time Setup Script](#3-run-the-one-time-setup-script) <br>
+  - [OS-Specific Dependencies](#os-specific-dependencies) <br>
   - [Setup Script Options](#setup-script-options)
 - [Quick Start](#quick-start)
-  - [Phone / Companion Device Access](#phone--companion-device-access)
-  - [Manual CLI Launch](#manual-cli-launch)
+  - [Phone / Companion Device Access](#phone--companion-device-access) <br>
+  - [Manual CLI Launch](#manual-cli-launch) <br>
 - [Chrome Extension Permissions Explained](#chrome-extension-permissions-explained)
-  - [API Permissions](#api-permissions)
-  - [Host Permissions](#host-permissions)
+  - [API Permissions](#api-permissions) <br>
+  - [Host Permissions](#host-permissions) <br>
   - [Security Summary](#privacy--security-summary)
 - [Uninstalling](#uninstalling)
 - [Troubleshooting](#troubleshooting)
