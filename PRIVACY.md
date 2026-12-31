@@ -1,4 +1,4 @@
-# Privacy Policy — MynaRead & MynaRead Bridge
+# Privacy Policy — MynaRead / MynaRead Bridge
 
 **Effective date:** December 30, 2026
 
