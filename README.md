@@ -57,9 +57,9 @@ This program requires installing the `MynaRead Bridge` companion app. Either dow
 - **Zero-Lag Synchronized Captions:** Instead of captions appearing seconds *after* someone speaks, MynaRead transcribes audio immediately while delaying audio playback by a small configurable buffer (default **2.5 s**, adjustable **0.5–12.0 s**). When you hear a sentence, its caption is already on screen.
 - **One-Click Browser Tab Capture:** Capture audio from any Chrome/Chromium tab via the **MynaRead Bridge** extension (toolbar popup or right-click menu) without configuring virtual audio cables.
 - **Bidirectional Media Control:** Pause/play, skip, adjust playback speed, or click any line in the caption history to seek the captured browser tab (or local audio file) straight to that moment.
-- **100% Local Speech Recognition:**
-  - **Default (CPU — Windows, macOS, Linux):** `Nemotron Speech EN 0.6B Streaming (int4)`
-  - **Other Supported Models:** `Nemotron 3.5 0.6B Streaming (fp16)`, `Whisper Large v3 Turbo (fp16)`, and more.
+- **100% Local Speech Recognition:**<br>
+  - **Default (CPU — Windows, macOS, Linux):** `Nemotron Speech EN 0.6B Streaming (int4)`<br>
+  - **Other Supported Models:** `Nemotron 3.5 0.6B Streaming (fp16)`, `Whisper Large v3 Turbo (fp16)`, and more.<br>
 - **Music / Lyrics Mode (Vocal Separation):** Optional `UVR-MDX-NET-Voc_FT` vocal extraction strips background music before transcription. Automatically uses an NVIDIA CUDA GPU when available and falls back to CPU otherwise.
 - **Local Audio File Player:** Open `.wav`, `.mp3`, `.flac`, or `.ogg` files directly from the UI or CLI with scrubbing, vocal lookahead, and re-transcription.
 - **Phone / Tablet Streaming:** Stream synced captions (and optionally delayed audio) to your phone over local Wi-Fi or Tailscale, protected by a 6-digit PIN and QR code—with per-device Caption Sync calibration for Bluetooth headphones/speakers.
