@@ -10,6 +10,7 @@ Traditional live captioning always lags behind audio, so MynaRead delays the aud
 - So-so for music (word error rate for lyrics is somewhat high). <br>
 - Not so good for audio-visual content like Youtube (the video will not sync with the audio). <br>
   <br>
+  
 MynaRead captures audio from any Chrome browser tab or local audio file, transcribes it on your computer, and streams the captions in sync with delayed audio to your desktop or phone.<br>
 <br>
 (Note: This program runs locally, so even if you want only want to read the caption on your phone, you need to keep the program running on your computer.)<bR>
