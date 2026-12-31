@@ -112,6 +112,8 @@ MynaRead consists of two local components that work together over loopback (`127
 ## Installation
   
 MynaRead supports **Windows**, **macOS**, and **Linux** (64-bit).
+
+> **Platform testing status:** MynaRead has been tested on **Windows**. **macOS** and **Linux** support is implemented but has not yet been tested on real hardware. If you run into any issues on macOS or Linux, please [open an issue on GitHub](https://github.com/parkknight/MynaRead/issues) with your OS version and error output (or latest log from `logs/`).
   
 ### 1. Install the Chrome Extension
   
